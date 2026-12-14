@@ -1,0 +1,146 @@
+/* ===== admin.css — muat SETELAH style.css dan tambahan.css. Tema: zamrud + emas, kaca buram ===== */
+body.adm{--ink:#f2eee2;--muted:#a8b7ac;--green:#4fb36a;--deep:#f2eee2;--tint:rgba(255,255,255,.05);--line:rgba(212,175,55,.22);--gold:#d4af37;--gold2:#f1d98a;--glass:rgba(11,22,16,.64);
+  --serif:"Cormorant Garamond",Merriweather,Georgia,serif;background:#08100b;color:var(--ink);min-height:100vh;overflow-x:hidden}
+
+/* ---- latar: foto berganti + lampu sorot + debu emas ---- */
+.adm-bg{position:fixed;inset:0;z-index:-2;background:#08100b}
+.bg-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.12);transition:opacity 1.8s ease,transform 9s ease,filter .8s}
+.bg-slide.active{opacity:1;transform:scale(1)}
+.in-panel .bg-slide{filter:blur(6px) saturate(.75)}
+.adm-veil{position:absolute;inset:0;background:radial-gradient(560px circle at var(--mx,50%) var(--my,30%),rgba(212,175,55,.13),transparent 62%),linear-gradient(160deg,rgba(4,12,8,.88),rgba(8,28,17,.7));transition:background .8s}
+.in-panel .adm-veil{background:radial-gradient(560px circle at var(--mx,50%) var(--my,30%),rgba(212,175,55,.1),transparent 62%),linear-gradient(160deg,rgba(4,10,7,.93),rgba(7,22,14,.86))}
+#dust{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+
+/* ---- header kaca ---- */
+body.adm .top{background:rgba(8,18,12,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+body.adm .brand{color:#fff}
+body.adm .logo{background:#0b1a11;box-shadow:0 0 0 1.5px var(--gold),0 0 18px rgba(212,175,55,.35)}
+
+/* ---- tombol emas ---- */
+body.adm .btn{background:linear-gradient(135deg,var(--gold2),var(--gold) 60%,#b8912a);color:#1b1505;box-shadow:0 4px 16px rgba(212,175,55,.25)}
+body.adm .btn:hover{background:linear-gradient(135deg,#f8e7a8,#e3be4c 60%,#c49a2e);box-shadow:0 8px 22px rgba(212,175,55,.4)}
+body.adm .btn.ghost{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1.5px rgba(212,175,55,.6)}
+body.adm .btn.ghost:hover{background:rgba(212,175,55,.12);box-shadow:inset 0 0 0 1.5px var(--gold)}
+body.adm .btn:disabled{opacity:.6}
+
+/* ---- kartu kaca & isian ---- */
+body.adm .card{background:var(--glass);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06);color:var(--ink)}
+body.adm input,body.adm select,body.adm textarea{background:rgba(255,255,255,.06);border:1px solid rgba(212,175,55,.25);color:var(--ink);border-radius:11px;transition:border-color .2s,box-shadow .2s,background .2s}
+body.adm input::placeholder,body.adm textarea::placeholder{color:rgba(168,183,172,.55)}
+body.adm input:focus,body.adm select:focus,body.adm textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.2);background:rgba(255,255,255,.09)}
+body.adm select option{background:#10201a;color:#f2eee2}
+body.adm label{color:var(--gold2);font-size:.82rem;letter-spacing:.03em}
+body.adm .muted{color:var(--muted)}
+body.adm .msg.ok{color:#7ee2a0}body.adm .msg.err{color:#ff9a8f}
+.eyebrow{display:block;letter-spacing:.3em;font-size:.7rem;font-weight:700;color:var(--gold2)}
+
+/* ---- login ---- */
+.login{min-height:calc(100vh - 140px);display:grid;grid-template-columns:1.1fr 440px;gap:64px;align-items:center;max-width:1080px;margin:0 auto;padding:30px 5vw}
+.login-intro{animation:admRise .9s ease both}
+.login-intro h1{font:700 clamp(2.5rem,5.2vw,4rem)/1.04 var(--serif);color:#fff;margin:14px 0 16px}
+.login-intro h1 em{background:linear-gradient(90deg,var(--gold2),var(--gold) 50%,#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s linear infinite}
+.login-intro p{color:#cfd9d1;max-width:480px;font-size:1.05rem}
+.login-feats{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;color:var(--gold2);font-weight:600;font-size:.95rem}
+.login-card{max-width:none;margin:0;text-align:center;padding:36px 32px 28px;position:relative;overflow:hidden;animation:admRise .9s .15s ease both}
+.login-card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);background-size:200% 100%;animation:shine 4s linear infinite}
+.login-card h2{font:700 2rem var(--serif);color:#fff;margin:6px 0 0}
+.login-card label,.login-card .msg{text-align:left}
+.login-logo{width:88px;height:88px;margin:0 auto;object-fit:contain;filter:drop-shadow(0 0 18px rgba(212,175,55,.5));animation:float 3.5s ease-in-out infinite}
+.pw{position:relative;display:block}
+.pw input{padding-right:48px}
+.pw button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;cursor:pointer;font-size:1.05rem;padding:6px 8px;color:var(--gold2)}
+.api-box{text-align:left;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;font-size:.88rem}
+.api-box summary{cursor:pointer;color:var(--gold2);font-weight:600}
+.api-box label{margin-top:10px}
+@keyframes admRise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes shine{to{background-position:-200% 0}}
+
+/* ---- panel ---- */
+.shell{display:grid;grid-template-columns:250px 1fr;gap:22px;max-width:1280px;margin:0 auto;padding:28px 4vw 40px;align-items:start;animation:admRise .7s ease both}
+.side{position:sticky;top:92px;padding:18px 14px}
+.side-brand{display:flex;gap:12px;align-items:center;padding:4px 8px 16px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.side-brand img{width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(212,175,55,.45))}
+.side-brand b{display:block;font:700 1.15rem var(--serif);color:#fff;line-height:1.1}
+.side-brand small{color:var(--gold2);font-size:.72rem;letter-spacing:.08em}
+body.adm .side .tabs{display:grid;gap:3px;margin:0}
+body.adm .side .tabs button{display:flex;align-items:center;gap:11px;text-align:left;border:0;background:transparent;color:var(--ink);padding:11px 12px;border-radius:12px;font-weight:600;font-size:.93rem;transition:background .2s,transform .2s,color .2s}
+body.adm .side .tabs button:hover{background:rgba(255,255,255,.07);transform:translateX(4px)}
+body.adm .side .tabs button.on{background:linear-gradient(90deg,rgba(212,175,55,.24),rgba(212,175,55,.04));color:var(--gold2);box-shadow:inset 3px 0 0 var(--gold)}
+.ic{width:24px;text-align:center;font-size:1.05rem}
+.badge{margin-left:auto;font-style:normal;font-size:.72rem;background:rgba(212,175,55,.2);color:var(--gold2);padding:1px 9px;border-radius:99px}
+
+.content{min-width:0}
+.main-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.main-head h2{font:700 clamp(2rem,4vw,2.8rem)/1.05 var(--serif);color:#fff;margin:4px 0 2px}
+.main-head p{margin:0;max-width:520px;font-size:.92rem}
+.main-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.main-tools input{width:220px}
+
+/* ---- tabel ---- */
+body.adm .adm table{min-width:640px}
+body.adm .adm th{background:rgba(212,175,55,.1);color:var(--gold2);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+body.adm .adm td{border-bottom:1px solid rgba(255,255,255,.07);color:var(--ink)}
+.adm tbody tr{transition:background .2s;animation:rowIn .5s ease both;animation-delay:calc(var(--i,0)*35ms)}
+.adm tbody tr:hover{background:rgba(212,175,55,.08)}
+@keyframes rowIn{from{opacity:0;transform:translateY(8px)}}
+.act{white-space:nowrap}
+.ibtn{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.ibtn:hover{background:rgba(212,175,55,.18);border-color:var(--gold);transform:translateY(-2px)}
+.ibtn.del:hover{background:rgba(229,83,75,.22);border-color:#e5534b}
+.thumb{display:block;width:58px;height:40px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.pill{display:inline-block;padding:2px 11px;border-radius:99px;font-size:.76rem;font-weight:700;border:1px solid rgba(255,255,255,.2);color:#d7e0d9}
+.p-baru,.p-menunggu{color:#ffd98a;border-color:rgba(255,200,87,.5);background:rgba(255,200,87,.1)}
+.p-diproses{color:#9cc8ff;border-color:rgba(100,170,255,.5);background:rgba(100,170,255,.1)}
+.p-selesai,.p-tampil{color:#8ee6ab;border-color:rgba(79,179,106,.55);background:rgba(79,179,106,.12)}
+.p-ditolak,.p-sembunyi{color:#ff9a8f;border-color:rgba(229,83,75,.5);background:rgba(229,83,75,.1)}
+.empty{padding:48px 20px;text-align:center;color:var(--muted)}
+.empty b{display:block;font-size:2.4rem;margin-bottom:6px}
+
+/* ---- dialog ---- */
+body.adm dialog{padding:0;border:1px solid var(--line);border-radius:22px;background:rgba(10,21,15,.95);color:var(--ink);width:min(660px,94vw);overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.65)}
+body.adm dialog[open]{animation:pop .32s cubic-bezier(.2,.9,.3,1.15)}
+body.adm dialog::backdrop{background:rgba(3,8,5,.72);backdrop-filter:blur(6px)}
+@keyframes pop{from{opacity:0;transform:translateY(22px) scale(.96)}}
+#dlgForm{display:flex;flex-direction:column;max-height:88vh}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
+.dlg-head h3{margin:0;font:700 1.7rem var(--serif);color:var(--gold2)}
+.x{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,transform .3s}
+.x:hover{background:rgba(255,255,255,.1);transform:rotate(90deg)}
+.dlg-fields{padding:20px 24px;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:none;margin:0}
+.dlg-fields .wide{grid-column:1/-1}
+.dlg-foot{display:flex;justify-content:flex-end;gap:10px;padding:16px 24px;border-top:1px solid var(--line);background:rgba(0,0,0,.25)}
+
+/* ---- toast & footer ---- */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);opacity:0;background:linear-gradient(135deg,#17301f,#0c1a12);border:1px solid var(--gold);color:var(--gold2);padding:11px 24px;border-radius:99px;box-shadow:0 12px 32px rgba(0,0,0,.5);pointer-events:none;transition:opacity .35s,transform .35s;z-index:60;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.adm-foot{text-align:center;color:rgba(168,183,172,.7);font-size:.78rem;letter-spacing:.08em;padding:10px 0 28px}
+
+/* ---- layar kecil ---- */
+@media(max-width:900px){
+  .login{grid-template-columns:1fr;gap:28px;min-height:0}
+  .login-intro{text-align:center}.login-intro p{margin:0 auto}.login-feats{justify-items:center}
+  .shell{grid-template-columns:1fr}
+  .side{position:static;padding:12px}.side-brand{display:none}
+  body.adm .side .tabs{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px}
+  body.adm .side .tabs button{flex:none;white-space:nowrap}
+  body.adm .side .tabs button.on{box-shadow:inset 0 -3px 0 var(--gold)}
+  .main-tools input{width:100%}.main-tools{width:100%}.main-tools .btn{flex:none}
+}
+@media(max-width:560px){.dlg-fields{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.bg-slide{transition:opacity .5s;transform:none}.login-intro,.login-card,.shell,.adm tbody tr,.login-logo,.login-intro h1 em,.login-card::before{animation:none!important}#dust{display:none}}
+
+/* ---- unggah file & petunjuk isian ---- */
+.hint{display:block;color:var(--muted);font-size:.74rem;font-weight:400;letter-spacing:0;margin:-2px 0 2px}
+.upl{display:flex;gap:8px;align-items:stretch}
+.upl input{flex:1;min-width:0}
+.upl .btn{flex:none;white-space:nowrap}
+.upst{display:block;font-size:.8rem;color:var(--gold2);min-height:1.1em;font-weight:400;letter-spacing:0}
+.upprev{display:block}
+.thumb.big{width:170px;height:106px;margin-top:6px}
+body.adm input[type=date]{color-scheme:dark}
+
+/* ---- status pesanan tambahan ---- */
+.p-dikirim{color:#9cc8ff;border-color:rgba(100,170,255,.5);background:rgba(100,170,255,.1)}
+.p-dibatalkan{color:#ff9a8f;border-color:rgba(229,83,75,.5);background:rgba(229,83,75,.1)}
+body.adm .upl textarea{flex:1;min-width:0}
+@media(max-width:560px){.upl{flex-direction:column}.upl .btn{width:100%}.act{white-space:normal}}

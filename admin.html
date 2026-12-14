@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Desa Kolisia B</title>
+<link rel="icon" href="img/logo-kolisia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tambahan.css">
+<link rel="stylesheet" href="admin.css">
+<script src="config.js"></script>
+</head>
+<body class="adm">
+
+<!-- Latar foto berganti-ganti + debu emas -->
+<div class="adm-bg" aria-hidden="true">
+  <div class="bg-slide active" style="background-image:url('img/hero.jpg')"></div>
+  <div class="bg-slide" style="background-image:url('img/hero1.jpg')"></div>
+  <div class="bg-slide" style="background-image:url('img/warga.jpg')"></div>
+  <div class="bg-slide" style="background-image:url('img/tentang.jpg')"></div>
+  <div class="adm-veil"></div>
+</div>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<header class="top adm-top">
+  <a class="brand" href="index.html"><i class="logo"><img src="img/logo-kolisia.png" alt="Logo Desa Kolisia B"></i><span>Admin<br>Kolisia B</span></a>
+  <div class="row" style="margin:0">
+    <a class="btn ghost sm" href="index.html">Lihat website</a>
+    <button class="btn sm" id="btnOut" type="button" hidden>Keluar</button>
+  </div>
+</header>
+
+<main>
+  <!-- LOGIN -->
+  <section id="login" class="login">
+    <div class="login-intro">
+      <small class="eyebrow">PEMERINTAH DESA KOLISIA B</small>
+      <h1>Pusat Kendali <em>Website Desa</em></h1>
+      <p>Kelola berita, video, wisata, testimoni, dan layanan warga dari satu tempat. Setiap perubahan langsung tampil di website.</p>
+      <ul class="login-feats"><li>🔐 Akses khusus petugas desa</li><li>✨ Perubahan tampil seketika</li><li>🛡️ Data warga tetap terlindungi</li></ul>
+    </div>
+
+    <div class="card form login-card">
+      <img class="login-logo" src="img/logo-kolisia.png" alt="Logo Desa Kolisia B">
+      <h2>Login Admin</h2>
+      <p class="muted">Masukkan password untuk melanjutkan.</p>
+      <label>Password
+        <span class="pw"><input id="pass" type="password" autocomplete="current-password" placeholder="••••••••"><button type="button" id="pwEye" aria-label="Tampilkan password">👁</button></span>
+      </label>
+      <button class="btn block" id="btnIn" type="button">Masuk</button>
+      <p class="msg" id="msgIn"></p>
+      <details class="api-box" id="apiBox">
+        <summary>Koneksi server</summary>
+        <label>URL Web App (Apps Script)<input id="apiUrl" placeholder="https://script.google.com/macros/s/.../exec"></label>
+      </details>
+    </div>
+  </section>
+
+  <!-- PANEL -->
+  <section id="panel" class="shell" hidden>
+    <aside class="side card">
+      <div class="side-brand"><img src="img/logo-kolisia.png" alt=""><div><b>Desa Kolisia B</b><small>Panel Administrasi</small></div></div>
+      <nav class="tabs" id="admTabs" aria-label="Menu data"></nav>
+    </aside>
+
+    <div class="content">
+      <div class="main-head">
+        <div>
+          <small class="eyebrow">KELOLA DATA</small>
+          <h2 id="admTitle">Surat</h2>
+          <p class="muted" id="admDesc"></p>
+        </div>
+        <div class="main-tools">
+          <select id="admView" aria-label="Tampilan arsip" hidden><option value="aktif">Aktif</option><option value="arsip">📦 Arsip</option><option value="semua">Semua</option></select>
+          <input id="admSearch" type="search" placeholder="🔍 Cari data…" aria-label="Cari data">
+          <button class="btn" id="btnAdd" type="button">+ Tambah data</button>
+        </div>
+      </div>
+      <p class="msg" id="msgAdm"></p>
+      <div class="card scroll adm"><table id="admTbl"></table></div>
+    </div>
+  </section>
+</main>
+
+<footer class="adm-foot">© Pemerintah Desa Kolisia B · Panel Administrasi</footer>
+<input type="file" id="fileIn" hidden>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="dlg">
+  <form id="dlgForm">
+    <header class="dlg-head"><h3 id="dlgTitle"></h3><button type="button" class="x" id="dlgX" aria-label="Tutup">✕</button></header>
+    <div id="dlgFields" class="dlg-fields"></div>
+    <footer class="dlg-foot"><button class="btn ghost" type="button" id="dlgCancel">Batal</button><button class="btn">Simpan</button></footer>
+  </form>
+</dialog>
+
+<script src="qrcode.js"></script>
+<script src="cetak.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

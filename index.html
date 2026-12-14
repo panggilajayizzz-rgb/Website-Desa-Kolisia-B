@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Desa Kolisia B</title>
+<link rel="icon" href="img/logo-kolisia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tambahan.css">
+<script src="config.js"></script>
+<script src="theme.js"></script>
+</head>
+<body>
+<div class="topbar"><span>Melayani warga setiap hari kerja</span><span>Kec. Magepanda, Kab. Sikka, Flores</span><span>Transparan &amp; Terbuka</span><span>Butuh bantuan? Datang ke kantor desa</span></div>
+<header class="top">
+  <a class="brand" href="#beranda"><i class="logo"><img src="img/logo-kolisia.png" alt="Logo Desa Kolisia B"></i><span>Desa<br>Kolisia B</span></a>
+  <nav id="nav">
+    <a href="#beranda">Beranda</a><a href="#profil">Profil</a><a href="#surat">Surat Online</a><a href="#transparansi">Transparansi</a>
+    <a href="#bumdes">BUMDes</a><a href="#wisata">Wisata</a><a href="#dokumentasi">Dokumentasi</a><a href="#lokasi">Lokasi</a><a href="#lainnya">Lainnya</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Ganti tema">🌙</button>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <a class="btn sm" href="#surat">Ajukan surat</a>
+</header>
+
+<main>
+<!-- BERANDA -->
+<section class="page on" id="beranda">
+
+  <!-- HERO dengan foto yang berganti-ganti -->
+  <div class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('img/hero.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('img/hero1.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('img/warga.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('img/tentang.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-in">
+      <div>
+        <span class="tag">Pemerintah Desa</span>
+        <h1>Bersama, membangun <em>desa yang lebih baik</em></h1>
+        <p>Ajukan surat, pantau anggaran, dan sampaikan laporan dari rumah. Layanan Desa Kolisia B yang cepat, terbuka, dan mudah dipakai.</p>
+        <div class="row">
+          <a class="btn" href="#surat">Ajukan surat</a>
+          <a class="btn light" href="#lapor">Lapor warga</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>Layanan cepat untuk warga</h3>
+        <p class="muted">Pilih surat yang Anda butuhkan.</p>
+        <div class="chips">
+          <a href="#surat">Domisili</a><a href="#surat">Usaha</a><a href="#surat">SKTM</a><a href="#surat">Pengantar</a>
+        </div>
+        <a class="btn block" href="#surat">Ajukan sekarang</a>
+        <small class="muted">Data Anda hanya dibaca petugas desa</small>
+      </aside>
+    </div>
+
+    <div class="hero-dots"></div>
+  </div>
+
+  <div class="quick">
+    <div class="quick-tabs"><span>Ajukan surat</span><span>Lapor warga</span><span>Cek status</span></div>
+    <div class="quick-row">
+      <label>Saya butuh
+        <select id="quick"><option>Surat Keterangan Domisili</option><option>Surat Keterangan Usaha</option><option>Surat Keterangan Tidak Mampu</option><option>Surat Pengantar</option><option value="lapor">Menyampaikan laporan</option></select></label>
+      <button class="btn" id="btnQuick" type="button">Lanjutkan</button>
+    </div>
+    <p class="muted center">Layanan online agar warga tidak perlu bolak-balik ke kantor desa.</p>
+  </div>
+
+  <div class="block-sec">
+    <h2 class="center">Layanan desa</h2>
+    <p class="muted center">Semua layanan utama dalam satu tempat.</p>
+    <div class="cards5">
+      <a class="svc" href="#surat"><i style="background:#2a7a3b">✉️</i><b>Surat Online</b><span>Ajukan surat tanpa antre dan pantau statusnya.</span><u>Buka layanan</u></a>
+      <a class="svc" href="#transparansi"><i style="background:#2b6cb0">📊</i><b>Transparansi</b><span>Lihat anggaran dan realisasi desa.</span><u>Lihat data</u></a>
+      <a class="svc" href="#bumdes"><i style="background:#d69e2e">🛒</i><b>BUMDes</b><span>Produk dan usaha milik desa.</span><u>Lihat produk</u></a>
+      <a class="svc" href="#lokasi"><i style="background:#2f855a">📍</i><b>Lokasi GPS</b><span>Temukan Desa Kolisia B di peta.</span><u>Buka peta</u></a>
+      <a class="svc" href="#lapor"><i style="background:#c53030">📣</i><b>Lapor Warga</b><span>Sampaikan keluhan dan masalah lingkungan.</span><u>Buat laporan</u></a>
+      <a class="svc" href="#wisata"><i style="background:#805ad5">🏞️</i><b>Wisata Desa</b><span>Jelajahi tempat wisata di Desa Kolisia B.</span><u>Lihat wisata</u></a>
+    </div>
+  </div>
+
+  <div class="mission">
+    <div class="mission-img" role="img" aria-label="Foto kegiatan desa"></div>
+    <div class="mission-text">
+      <small class="green">TENTANG DESA</small>
+      <h2>Melayani dengan sepenuh hati, <em>untuk warga Kolisia B</em></h2>
+      <p class="muted">Website ini membantu pemerintah desa bekerja lebih terbuka dan dekat dengan warga.</p>
+      <div class="feat">
+        <div><b>Transparansi</b><span>Anggaran desa dapat dilihat siapa saja.</span></div>
+        <div><b>Layanan cepat</b><span>Pengajuan surat dari rumah, status dapat dicek.</span></div>
+        <div><b>Suara warga</b><span>Setiap laporan masuk ke petugas desa.</span></div>
+        <div><b>Ekonomi desa</b><span>BUMDes menggerakkan usaha lokal.</span></div>
+      </div>
+      <a class="btn" href="#lainnya">Kenali perangkat desa</a>
+    </div>
+  </div>
+
+  <div class="stats-band">
+    <h2>Desa Kolisia B dalam angka</h2>
+    <!-- Angka bisa diubah dari panel admin (sheet Pengaturan) atau langsung di sini -->
+    <div class="stats4">
+      <div><b data-count="1250">0</b>Penduduk</div>
+      <div><b data-count="340">0</b>Kepala keluarga</div>
+      <div><b data-count="4">0</b>Dusun</div>
+      <div><b data-count="2">0</b>Unit usaha BUMDes</div>
+    </div>
+  </div>
+
+  <div class="block-sec" id="statistik">
+    <h2 class="center">Statistik &amp; progres desa</h2>
+    <p class="muted center">Data pembangunan dan kependudukan yang diperbarui oleh admin desa.</p>
+    <div id="statsBox" class="charts"></div>
+  </div>
+
+  <div class="block-sec" id="aparatur">
+    <h2 class="center">Pemerintah desa</h2>
+    <p class="muted center">Kepala desa dan perangkat desa. Ketuk kartu untuk melihat biodata lengkap.</p>
+    <div id="homePerangkat" class="grid3 aparat-grid"></div>
+    <p class="center"><a class="btn ghost" href="#profil">Lihat profil &amp; bagan desa</a></p>
+  </div>
+
+  <div class="block-sec">
+    <h2 class="center">Kabar desa</h2>
+    <div id="homeNews" hidden></div>
+    <div id="newsGrid" class="grid3"></div>
+  </div>
+
+  <div class="block-sec">
+    <h2 class="center">Dokumentasi desa</h2>
+    <p class="muted center">Kegiatan dan perlombaan warga Desa Kolisia B.</p>
+    <div id="homeDok" class="grid3"></div>
+    <p class="center"><a class="btn ghost" href="#dokumentasi">Lihat semua &amp; unggah foto</a></p>
+  </div>
+
+  <div class="block-sec">
+    <h2 class="center">Video desa</h2>
+    <p class="muted center">Cuplikan terbaru kegiatan dan keindahan Desa Kolisia B.</p>
+    <div id="videoBox" class="vid"></div>
+  </div>
+
+  <div class="block-sec">
+    <h2 class="center">Wisata desa</h2>
+    <p class="muted center">Tempat-tempat menarik untuk dikunjungi.</p>
+    <div id="homeWisata" class="grid3"></div>
+    <p class="center"><a class="btn ghost" href="#wisata">Lihat semua wisata</a></p>
+  </div>
+
+  <div class="block-sec" id="testi">
+    <h2 class="center">Kata mereka tentang Desa Kolisia B</h2>
+    <p class="muted center">Pengalaman warga dan pengunjung dari luar desa.</p>
+    <div id="listTesti" class="grid3"></div>
+    <details class="testi-form card">
+      <summary>✍️ Tulis testimoni Anda</summary>
+      <form id="formTesti" class="form">
+        <label>Nama<input name="Nama" required maxlength="60"></label>
+        <label>Anda sebagai<select name="Asal"><option>Warga Kolisia B</option><option>Pengunjung</option><option>Wisatawan</option></select></label>
+        <label>Penilaian<select name="Rating"><option value="5">★★★★★ (5)</option><option value="4">★★★★ (4)</option><option value="3">★★★ (3)</option><option value="2">★★ (2)</option><option value="1">★ (1)</option></select></label>
+        <label>Testimoni<textarea name="Isi" rows="3" required maxlength="300"></textarea></label>
+        <button class="btn">Kirim testimoni</button>
+        <p class="msg" id="msgTesti"></p>
+      </form>
+    </details>
+  </div>
+
+  <div class="cta">
+    <div><h2>Ada yang perlu <em>dilaporkan?</em></h2><p class="muted">Sampaikan laporan Anda. Petugas desa akan menindaklanjuti dan memperbarui statusnya.</p><a class="btn" href="#lapor">Buat laporan</a></div>
+    <div class="cta-img" role="img" aria-label="Foto warga desa"></div>
+  </div>
+</section>
+
+<!-- PROFIL DESA -->
+<section class="page" id="profil"><div class="wrap">
+  <h2>Profil Desa</h2>
+  <div class="profil-grid">
+    <div class="card prof"><h3>🎯 Visi</h3><p id="visiTxt" class="muted"></p></div>
+    <div class="card prof"><h3>🧭 Misi</h3><ol id="misiList" class="misi"></ol></div>
+  </div>
+  <div class="card prof"><h3>📜 Sejarah Desa</h3><div id="sejarahTxt" class="story"></div></div>
+  <h3 class="sec-t">Bagan struktur pemerintahan desa</h3>
+  <div id="baganBox" class="card bagan"></div>
+</div></section>
+
+<!-- SURAT -->
+<section class="page" id="surat"><div class="wrap">
+  <h2>Surat Online</h2>
+  <form id="formSurat" class="card form">
+    <label>Nama lengkap<input name="Nama" required></label>
+    <label>NIK<input name="NIK" required inputmode="numeric" minlength="16" maxlength="16" pattern="\d{16}"></label>
+    <label>Jenis surat
+      <select name="Jenis"><option>Surat Keterangan Domisili</option><option>Surat Keterangan Usaha</option><option>Surat Keterangan Tidak Mampu</option><option>Surat Pengantar</option></select></label>
+    <fieldset class="dom" id="domFields">
+      <label>Umur (tahun)<input name="Umur" type="number" min="1" max="120" inputmode="numeric" required></label>
+      <label>Pekerjaan<input name="Pekerjaan" maxlength="80" required></label>
+      <label>Status perkawinan<select name="Status Perkawinan"><option>Belum Kawin</option><option>Kawin</option><option>Cerai Hidup</option><option>Cerai Mati</option></select></label>
+      <label>Agama<select name="Agama"><option>Islam</option><option>Kristen Protestan</option><option>Katolik</option><option>Hindu</option><option>Buddha</option><option>Konghucu</option><option>Lainnya</option></select></label>
+    </fieldset>
+    <label>Keperluan<textarea name="Keperluan" rows="3" required></textarea></label>
+    <label>Nomor HP<input name="Telepon" type="tel" required></label>
+    <button class="btn">Kirim pengajuan</button>
+    <p class="msg" id="msgSurat"></p>
+  </form>
+  <div class="card form">
+    <label>Cek status dengan kode pengajuan<input id="cekId" placeholder="SRT-261127-1234"></label>
+    <button class="btn ghost" id="btnCek" type="button">Cek status</button>
+    <p class="msg" id="msgCek"></p>
+  </div>
+</div></section>
+
+<!-- TRANSPARANSI -->
+<section class="page" id="transparansi"><div class="wrap">
+  <h2>Transparansi Anggaran</h2>
+  <div id="ringkas" class="stats"></div>
+  <div class="card scroll"><table id="tblTrans"></table></div>
+</div></section>
+
+<!-- BUMDES -->
+<section class="page" id="bumdes"><div class="wrap">
+  <h2>BUMDes</h2>
+  <p class="muted">Produk dan usaha milik desa. Pesan langsung di sini: pesanan tercatat di database desa, lalu lanjut ke WhatsApp penjual.</p>
+  <div id="listBumdes" hidden></div>
+  <div id="bumdesGrid" class="grid3"></div>
+</div></section>
+
+<!-- WISATA -->
+<section class="page" id="wisata"><div class="wrap">
+  <h2>Wisata Desa</h2>
+  <p class="muted">Daftar tempat wisata di Desa Kolisia B. Data dikelola oleh admin desa.</p>
+  <div id="listWisata" class="grid3"></div>
+</div></section>
+
+<!-- DOKUMENTASI -->
+<section class="page" id="dokumentasi"><div class="wrap">
+  <h2>Dokumentasi Desa</h2>
+  <p class="muted">Foto kegiatan dan perlombaan warga. Warga boleh mengunggah foto; foto tampil setelah disetujui admin.</p>
+  <details class="testi-form card"><summary>📷 Unggah foto kegiatan</summary>
+    <form id="formDok" class="form">
+      <label>Nama Anda<input name="Nama" required maxlength="60"></label>
+      <label>Judul kegiatan<input name="Judul" required maxlength="100"></label>
+      <label>Kategori<select name="Kategori"><option>Kegiatan Desa</option><option>Perlombaan</option><option>Gotong Royong</option><option>Budaya &amp; Adat</option><option>Lainnya</option></select></label>
+      <label>Tanggal kegiatan<input name="Tanggal" type="date" id="dokTgl"></label>
+      <label>Keterangan<textarea name="Keterangan" rows="3" maxlength="300"></textarea></label>
+      <label>Foto<input type="file" id="dokFile" accept="image/*" required></label>
+      <button class="btn">Kirim foto</button>
+      <p class="msg" id="msgDok"></p>
+    </form>
+  </details>
+  <div id="listDok" class="grid3"></div>
+</div></section>
+
+<!-- LOKASI -->
+<section class="page" id="lokasi"><div class="wrap">
+  <h2>Lokasi Desa</h2>
+  <p class="muted">Desa Kolisia B, Kec. Magepanda, Kab. Sikka, Flores, Nusa Tenggara Timur.</p>
+  <iframe class="map" id="map" title="Peta Desa Kolisia B" loading="lazy"
+    src="https://maps.google.com/maps?q=Kolisia%20B%2C%20Magepanda%2C%20Sikka%2C%20Nusa%20Tenggara%20Timur&z=14&output=embed"></iframe>
+  <div class="row"><button class="btn" id="btnGps" type="button">Tampilkan lokasi saya</button>
+    <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kolisia%20B%20Magepanda%20Sikka">Buka di Google Maps</a></div>
+  <p class="msg" id="msgGps"></p>
+</div></section>
+
+<!-- LAINNYA -->
+<section class="page" id="lainnya"><div class="wrap">
+  <h2>Lainnya</h2>
+  <div class="tabs" id="tabs">
+    <button data-tab="berita" class="on">Berita &amp; Pengumuman</button><button data-tab="lapor">Lapor Warga</button>
+    <button data-tab="perangkat">Perangkat &amp; Lembaga</button><button data-tab="api">Koneksi API</button>
+  </div>
+  <div class="tab" id="tab-berita"><div id="listBerita" hidden></div><div id="newsList" class="grid3"></div></div>
+  <div class="tab" id="tab-lapor" hidden>
+    <form id="formLapor" class="card form">
+      <label>Nama<input name="Nama" required></label>
+      <label>Kategori<select name="Kategori"><option>Infrastruktur</option><option>Keamanan</option><option>Kesehatan</option><option>Lingkungan</option><option>Lainnya</option></select></label>
+      <label>Isi laporan<textarea name="Isi" rows="4" required></textarea></label>
+      <label>Lokasi kejadian<input name="Lokasi" id="lokLapor" placeholder="Alamat atau koordinat"></label>
+      <button class="btn ghost" type="button" id="btnLokLapor">Ambil lokasi GPS saya</button>
+      <button class="btn">Kirim laporan</button>
+      <p class="msg" id="msgLapor"></p>
+    </form>
+  </div>
+  <div class="tab" id="tab-perangkat" hidden><div id="listPerangkat" class="grid"></div></div>
+  <div class="tab" id="tab-api" hidden>
+    <div class="card form">
+      <label>URL Web App Google Apps Script<input id="apiUrl" placeholder="https://script.google.com/macros/s/.../exec"></label>
+      <div class="row"><button class="btn" id="btnSaveApi" type="button">Simpan</button><button class="btn ghost" id="btnTestApi" type="button">Tes koneksi</button></div>
+      <p class="msg" id="msgApi"></p>
+      <p class="muted">Tanpa URL, situs memakai data contoh. URL disimpan di browser ini saja.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<dialog id="orderDlg" class="pdlg">
+  <form id="orderForm" class="form">
+    <header class="pd-head"><h3>🛍️ Pesan produk</h3><button type="button" class="x" data-close aria-label="Tutup">✕</button></header>
+    <div class="ord-prod" id="ordProd"></div>
+    <label>Jumlah<span class="qty"><button type="button" data-q="-1" aria-label="Kurangi">−</button><input name="Jumlah" id="ordQty" type="number" min="1" max="99" value="1" required inputmode="numeric"><button type="button" data-q="1" aria-label="Tambah">+</button></span></label>
+    <label>Nama<input name="Nama" required maxlength="100"></label>
+    <label>Nomor HP / WhatsApp<input name="Telepon" type="tel" required></label>
+    <label>Alamat pengiriman / pengambilan<textarea name="Alamat" rows="2" required maxlength="300"></textarea></label>
+    <label>Catatan (opsional)<input name="Catatan" maxlength="300"></label>
+    <div class="ord-total">Total <b id="ordTotal">Rp 0</b></div>
+    <button class="btn block">Kirim pesanan</button>
+    <p class="msg" id="msgOrder"></p>
+  </form>
+</dialog>
+
+<dialog id="infoDlg" class="pdlg">
+  <div class="pd-head"><h3>Biodata</h3><button type="button" class="x" data-close aria-label="Tutup">✕</button></div>
+  <div id="infoBody"></div>
+</dialog>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><b class="fb"><img class="flogo" src="img/logo-kolisia.png" alt=""> Desa Kolisia B</b><p>Pemerintah desa yang melayani dengan terbuka dan dekat dengan warga.</p></div>
+    <div><b>Tautan</b><a href="#beranda">Beranda</a><a href="#surat">Surat Online</a><a href="#transparansi">Transparansi</a><a href="#bumdes">BUMDes</a><a href="#wisata">Wisata</a><a href="#dokumentasi">Dokumentasi</a><a href="#profil">Profil Desa</a></div>
+    <div><b>Lainnya</b><a href="#lokasi">Lokasi</a><a href="#lapor">Lapor Warga</a><a href="#lainnya">Berita</a><a href="admin.html">Login admin</a></div>
+    <div><b>Alamat</b><p>Desa Kolisia B, Kec. Magepanda, Kab. Sikka, Flores, NTT</p></div>
+  </div>
+  <div class="copy">© Pemerintah Desa Kolisia B. Hak cipta dilindungi.</div>
+</footer>
+<script src="script.js"></script>
+<script src="extras.js"></script>
+<script src="fitur.js"></script>
+<script src="dokumentasi.js"></script>
+</body>
+</html>
